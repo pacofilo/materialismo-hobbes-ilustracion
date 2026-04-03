@@ -1,0 +1,1651 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El materialismo: de Hobbes a la Ilustración — Filosofía · IES Alquipir</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #FAF9F5;
+            --bg-secondary: #F0EDE6;
+            --bg-card: #FFFFFF;
+            --text-primary: #2D2B28;
+            --text-secondary: #6B6560;
+            --text-tertiary: #9B9590;
+            --accent: #4A7FA5;
+            --accent-hover: #356A8E;
+            --accent-light: rgba(74, 127, 165, 0.08);
+            --accent-light-hover: rgba(74, 127, 165, 0.14);
+            --border: rgba(0, 0, 0, 0.06);
+            --border-hover: rgba(0, 0, 0, 0.12);
+            --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
+            --shadow-md: 0 2px 8px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+            --shadow-lg: 0 4px 16px rgba(0,0,0,0.08), 0 2px 4px rgba(0,0,0,0.04);
+            --radius: 12px;
+            --radius-sm: 8px;
+            --highlight: #E8F4F8;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+            font-size: 17px;
+            min-height: 100vh;
+        }
+
+        /* ── Header ── */
+        .header {
+            background: var(--bg-primary);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .header-inner {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 16px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            width: 36px;
+            height: 36px;
+            background: var(--accent);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .logo-text {
+            font-family: 'Instrument Serif', Georgia, serif;
+            font-size: 22px;
+            color: var(--text-primary);
+            letter-spacing: -0.02em;
+        }
+
+        .header-nav {
+            display: flex;
+            gap: 8px;
+        }
+
+        .header-nav a {
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-secondary);
+            text-decoration: none;
+            padding: 6px 12px;
+            border-radius: var(--radius-sm);
+            transition: all 0.2s ease;
+        }
+
+        .header-nav a:hover {
+            background: var(--accent-light);
+            color: var(--accent);
+        }
+
+        /* ── Hero ── */
+        .hero {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 56px 24px 40px;
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+        }
+
+        .hero-portrait {
+            flex-shrink: 0;
+            width: 200px;
+            height: 260px;
+            border-radius: var(--radius);
+            overflow: hidden;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            background: var(--bg-secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-portrait-placeholder {
+            font-size: 80px;
+            opacity: 0.4;
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--accent);
+            background: var(--accent-light);
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        .hero-text h1 {
+            font-family: 'Instrument Serif', Georgia, serif;
+            font-size: 42px;
+            font-weight: 400;
+            color: var(--text-primary);
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+            margin-bottom: 6px;
+        }
+
+        .hero-dates {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 19px;
+            font-weight: 500;
+            color: var(--text-tertiary);
+            margin-bottom: 16px;
+        }
+
+        .hero-subtitle {
+            font-family: 'Instrument Serif', Georgia, serif;
+            font-style: italic;
+            font-size: 23px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .hero-intro {
+            font-size: 19px;
+            color: var(--text-secondary);
+            line-height: 1.75;
+        }
+
+        /* ── Table of contents ── */
+        .toc {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 24px 40px;
+        }
+
+        .toc-inner {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 24px 28px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .toc-label {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-tertiary);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            width: 100%;
+            margin-bottom: 4px;
+        }
+
+        .toc-link {
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-secondary);
+            text-decoration: none;
+            padding: 6px 14px;
+            border-radius: 20px;
+            border: 1px solid var(--border);
+            transition: all 0.2s ease;
+        }
+
+        .toc-link:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            background: var(--accent-light);
+        }
+
+        /* ── Content sections ── */
+        .content {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 24px 60px;
+        }
+
+        .section {
+            margin-bottom: 48px;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section-icon {
+            font-size: 23px;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--accent-light);
+            border-radius: var(--radius-sm);
+        }
+
+        .section-title {
+            font-family: 'Instrument Serif', Georgia, serif;
+            font-size: 28px;
+            font-weight: 400;
+            color: var(--text-primary);
+            letter-spacing: -0.01em;
+        }
+
+        /* ── Prose blocks ── */
+        .prose {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px 32px;
+        }
+
+        .prose p {
+            font-size: 17px;
+            color: var(--text-secondary);
+            line-height: 1.85;
+            margin-bottom: 16px;
+        }
+
+        .prose p:last-child {
+            margin-bottom: 0;
+        }
+
+        .prose strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .highlight {
+            background: var(--highlight);
+            padding: 1px 6px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+
+        /* ── Quote block ── */
+        .quote-block {
+            margin: 20px 0;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--accent);
+            border-radius: var(--radius);
+            padding: 24px 28px;
+        }
+
+        .quote-text {
+            font-family: 'Instrument Serif', Georgia, serif;
+            font-style: italic;
+            font-size: 21px;
+            color: var(--text-primary);
+            line-height: 1.6;
+            margin-bottom: 12px !important;
+        }
+
+        .quote-author {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-tertiary);
+            letter-spacing: 0.02em;
+        }
+
+        /* ── Concepts grid ── */
+        .concepts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 16px;
+        }
+
+        .concept-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 20px 22px;
+            transition: all 0.2s ease;
+        }
+
+        .concept-card:hover {
+            border-color: var(--accent);
+            box-shadow: var(--shadow-md);
+            transform: translateY(-1px);
+        }
+
+        .concept-card h4 {
+            font-size: 17px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 10px;
+        }
+
+        .concept-card p {
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* ── Philosopher cards ── */
+        .philosophers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 20px;
+        }
+
+        .philosopher-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 24px;
+            transition: all 0.2s ease;
+        }
+
+        .philosopher-card:hover {
+            border-color: var(--accent);
+            box-shadow: var(--shadow-md);
+        }
+
+        .philosopher-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 14px;
+        }
+
+        .philosopher-avatar {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            background: var(--accent-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+
+        .philosopher-meta h3 {
+            font-family: 'Instrument Serif', Georgia, serif;
+            font-size: 21px;
+            font-weight: 400;
+            color: var(--text-primary);
+            letter-spacing: -0.01em;
+        }
+
+        .philosopher-meta span {
+            font-size: 14px;
+            color: var(--text-tertiary);
+            font-weight: 500;
+        }
+
+        .philosopher-card p {
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.75;
+            margin-bottom: 14px;
+        }
+
+        .expand-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--accent);
+            background: var(--accent-light);
+            border: 1px solid transparent;
+            border-radius: 20px;
+            padding: 6px 14px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .expand-btn:hover {
+            background: var(--accent-light-hover);
+            border-color: var(--accent);
+        }
+
+        /* ── Timeline ── */
+        .timeline {
+            position: relative;
+            padding-left: 28px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 8px;
+            bottom: 8px;
+            width: 2px;
+            background: var(--border);
+            border-radius: 2px;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 28px;
+            padding-left: 20px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -34px;
+            top: 6px;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--accent);
+            border: 2px solid var(--bg-primary);
+            box-shadow: 0 0 0 2px var(--accent);
+        }
+
+        .timeline-year {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--accent);
+            background: var(--accent-light);
+            padding: 2px 10px;
+            border-radius: 10px;
+            margin-bottom: 6px;
+            letter-spacing: 0.04em;
+        }
+
+        .timeline-event {
+            font-size: 17px;
+            color: var(--text-secondary);
+            line-height: 1.75;
+        }
+
+        /* ── Context box ── */
+        .context-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 24px 28px;
+        }
+
+        .context-box h4 {
+            font-family: 'Instrument Serif', Georgia, serif;
+            font-size: 21px;
+            font-weight: 400;
+            color: var(--text-primary);
+            margin-bottom: 12px;
+        }
+
+        .context-box p {
+            font-size: 17px;
+            color: var(--text-secondary);
+            line-height: 1.85;
+            margin-bottom: 12px;
+        }
+
+        .context-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .context-box strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        /* ── Works list ── */
+        .works-list {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+
+        .work-item {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            padding: 20px 24px;
+            border-bottom: 1px solid var(--border);
+            transition: background 0.15s ease;
+        }
+
+        .work-item:last-child {
+            border-bottom: none;
+        }
+
+        .work-item:hover {
+            background: var(--bg-secondary);
+        }
+
+        .work-year {
+            flex-shrink: 0;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--accent);
+            background: var(--accent-light);
+            padding: 3px 10px;
+            border-radius: 10px;
+            margin-top: 2px;
+            letter-spacing: 0.04em;
+        }
+
+        .work-info h4 {
+            font-family: 'Instrument Serif', Georgia, serif;
+            font-size: 19px;
+            font-weight: 400;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+        }
+
+        .work-info p {
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* ── Glossary ── */
+        .glossary {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+
+        .glossary-term {
+            padding: 18px 24px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .glossary-term:last-child {
+            border-bottom: none;
+        }
+
+        .glossary-term dt {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+
+        .glossary-term dd {
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-left: 0;
+        }
+
+        /* ── Two-column layout ── */
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        /* ── Info banner ── */
+        .info-banner {
+            background: var(--accent-light);
+            border: 1px solid rgba(74, 127, 165, 0.2);
+            border-radius: var(--radius);
+            padding: 16px 20px;
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+
+        .info-banner-icon {
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        .info-banner p {
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        .info-banner strong {
+            color: var(--text-primary);
+        }
+
+        /* ── Footer ── */
+        .footer {
+            border-top: 1px solid var(--border);
+            padding: 24px;
+            text-align: center;
+            font-size: 14px;
+            color: var(--text-tertiary);
+        }
+
+        .footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* ══════════════════════════
+           MODAL / GLOBO
+        ══════════════════════════ */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.45);
+            backdrop-filter: blur(4px);
+            z-index: 1000;
+            padding: 24px;
+            overflow-y: auto;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal-box {
+            background: var(--bg-card);
+            border-radius: 16px;
+            box-shadow: 0 24px 64px rgba(0,0,0,0.2), 0 8px 24px rgba(0,0,0,0.12);
+            max-width: 700px;
+            width: 100%;
+            max-height: 85vh;
+            overflow-y: auto;
+            animation: modalIn 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        @keyframes modalIn {
+            from { opacity: 0; transform: scale(0.92) translateY(16px); }
+            to   { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        .modal-header {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 28px 28px 16px;
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            background: var(--bg-card);
+            border-radius: 16px 16px 0 0;
+            z-index: 1;
+        }
+
+        .modal-title {
+            font-family: 'Instrument Serif', Georgia, serif;
+            font-size: 26px;
+            font-weight: 400;
+            color: var(--text-primary);
+            line-height: 1.2;
+        }
+
+        .modal-subtitle {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-tertiary);
+            margin-top: 4px;
+        }
+
+        .modal-close {
+            background: var(--bg-secondary);
+            border: none;
+            border-radius: 50%;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 20px;
+            color: var(--text-secondary);
+            flex-shrink: 0;
+            transition: all 0.2s ease;
+        }
+
+        .modal-close:hover {
+            background: var(--accent-light);
+            color: var(--accent);
+        }
+
+        .modal-body {
+            padding: 24px 28px 28px;
+        }
+
+        .modal-body h4 {
+            font-family: 'Instrument Serif', Georgia, serif;
+            font-size: 21px;
+            font-weight: 400;
+            color: var(--text-primary);
+            margin-bottom: 10px;
+            margin-top: 20px;
+        }
+
+        .modal-body h4:first-child {
+            margin-top: 0;
+        }
+
+        .modal-body p {
+            font-size: 17px;
+            color: var(--text-secondary);
+            line-height: 1.85;
+            margin-bottom: 14px;
+        }
+
+        .modal-body p:last-child {
+            margin-bottom: 0;
+        }
+
+        .modal-body strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .modal-body em {
+            font-style: italic;
+        }
+
+        .modal-body ul {
+            margin: 10px 0 14px 20px;
+        }
+
+        .modal-body li {
+            font-size: 17px;
+            color: var(--text-secondary);
+            line-height: 1.75;
+            margin-bottom: 6px;
+        }
+
+        .modal-tag {
+            display: inline-flex;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--accent);
+            background: var(--accent-light);
+            padding: 3px 10px;
+            border-radius: 12px;
+            margin-bottom: 14px;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .modal-quote {
+            border-left: 3px solid var(--accent);
+            padding: 12px 16px;
+            margin: 16px 0;
+            background: var(--bg-secondary);
+            border-radius: 0 8px 8px 0;
+            font-family: 'Instrument Serif', Georgia, serif;
+            font-style: italic;
+            font-size: 18px;
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+
+        /* ── Responsive ── */
+        @media (max-width: 768px) {
+            .hero { flex-direction: column; padding: 32px 16px 24px; }
+            .hero-portrait { width: 100%; height: 180px; }
+            .hero-text h1 { font-size: 32px; }
+            .two-col { grid-template-columns: 1fr; }
+            .concepts-grid { grid-template-columns: 1fr; }
+            .philosophers-grid { grid-template-columns: 1fr; }
+            .content { padding: 0 16px 40px; }
+            .toc { padding: 0 16px 24px; }
+            .modal-box { max-height: 90vh; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ── HEADER ── -->
+<header class="header">
+    <div class="header-inner">
+        <div class="logo-area">
+            <div class="logo-icon">φ</div>
+            <span class="logo-text">IES Alquipir · Filosofía</span>
+        </div>
+        <nav class="header-nav">
+            <a href="#introduccion">Introducción</a>
+            <a href="#filosofos">Filósofos</a>
+            <a href="#conceptos">Conceptos</a>
+            <a href="#glosario">Glosario</a>
+        </nav>
+    </div>
+</header>
+
+<!-- ── HERO ── -->
+<div class="hero">
+    <div class="hero-portrait">
+        <span class="hero-portrait-placeholder">⚛️</span>
+    </div>
+    <div class="hero-text">
+        <div class="hero-tag">📖 Historia de la Filosofía Moderna</div>
+        <h1>El materialismo:<br>de Hobbes a la Ilustración</h1>
+        <p class="hero-dates">Siglos XVII – XVIII · 1651 → 1789</p>
+        <p class="hero-subtitle">«Todo cuanto existe es materia en movimiento.»</p>
+        <p class="hero-intro">La tradición materialista moderna arranca con Thomas Hobbes y recorre dos siglos de audacia filosófica hasta llegar al ateísmo radical de Holbach y La Mettrie. Este recorrido es la historia de cómo la ciencia mecanicista del siglo XVII engendró una filosofía que disolvía el alma, la providencia divina y el libre albedrío en el movimiento de la materia.</p>
+    </div>
+</div>
+
+<!-- ── TABLE OF CONTENTS ── -->
+<div class="toc">
+    <div class="toc-inner">
+        <span class="toc-label">Contenidos</span>
+        <a class="toc-link" href="#introduccion">Introducción</a>
+        <a class="toc-link" href="#filosofos">Filósofos clave</a>
+        <a class="toc-link" href="#linea-temporal">Línea temporal</a>
+        <a class="toc-link" href="#conceptos">Conceptos clave</a>
+        <a class="toc-link" href="#obras">Obras fundamentales</a>
+        <a class="toc-link" href="#contexto">Contexto histórico</a>
+        <a class="toc-link" href="#debates">Grandes debates</a>
+        <a class="toc-link" href="#glosario">Glosario</a>
+    </div>
+</div>
+
+<!-- ── MAIN CONTENT ── -->
+<main class="content">
+
+    <!-- ═══════ INTRODUCCIÓN ═══════ -->
+    <div class="section" id="introduccion">
+        <div class="section-header">
+            <div class="section-icon">🧭</div>
+            <h2 class="section-title">Introducción al materialismo moderno</h2>
+        </div>
+
+        <div class="prose" style="margin-bottom: 16px;">
+            <p>El <strong>materialismo filosófico</strong> es la doctrina según la cual todo cuanto existe —incluidos los seres vivos, la mente humana y los fenómenos sociales— es, en última instancia, materia y movimiento. No existen sustancias espirituales, almas inmortales ni fuerzas sobrenaturales: la realidad es física.</p>
+            <p>Esta posición tiene raíces antiguas (Demócrito, Epicuro, Lucrecio), pero su formulación moderna nace en el siglo XVII al calor de la <strong>Revolución Científica</strong>. El éxito del mecanicismo newtoniano —que explicaba el movimiento de los planetas con las mismas leyes que rigen la caída de las piedras— generó la tentación de extender ese programa explicativo a todo: incluyendo la vida, la sensación y el pensamiento.</p>
+            <p>El recorrido que cubre este tema arranca en <strong>Thomas Hobbes</strong> (1588–1679), el primer gran sistematizador del materialismo moderno, y llega hasta los <strong>materialistas franceses de la Ilustración</strong>: La Mettrie, Helvétius, d'Holbach. En ese trayecto encontramos debates apasionantes sobre el alma, el libre albedrío, el origen de las ideas, la naturaleza de la vida y los fundamentos del orden social.</p>
+        </div>
+
+        <div class="info-banner">
+            <span class="info-banner-icon">💡</span>
+            <p><strong>Clave interpretativa:</strong> El materialismo moderno no es sólo una tesis metafísica («todo es materia»). Es también una propuesta política (contra la autoridad religiosa), una teoría del conocimiento (contra el innatismo) y una ética (placer y dolor como únicos resortes de la conducta humana).</p>
+        </div>
+
+        <div class="quote-block">
+            <p class="quote-text">«La vida no es más que movimiento de los miembros… ¿Pues qué es el corazón sino un muelle, los nervios sino cuerdas, las articulaciones sino ruedas que dan movimiento al cuerpo entero?»</p>
+            <span class="quote-author">— Thomas Hobbes, <em>Leviatán</em> (1651), Introducción</span>
+        </div>
+    </div>
+
+    <!-- ═══════ FILÓSOFOS CLAVE ═══════ -->
+    <div class="section" id="filosofos">
+        <div class="section-header">
+            <div class="section-icon">👤</div>
+            <h2 class="section-title">Filósofos clave</h2>
+        </div>
+
+        <div class="philosophers-grid">
+
+            <div class="philosopher-card">
+                <div class="philosopher-header">
+                    <div class="philosopher-avatar">⚙️</div>
+                    <div class="philosopher-meta">
+                        <h3>Thomas Hobbes</h3>
+                        <span>1588 – 1679 · Inglaterra</span>
+                    </div>
+                </div>
+                <p>Padre del materialismo moderno. Para Hobbes todo es cuerpo: Dios (si existe), el alma, el pensamiento, el Estado. La filosofía debe explicarlo todo mediante movimiento y contacto. Su psicología mecanicista —sensación como movimiento nervioso, pensamiento como secuencia de imágenes— es la base de su gran edificio político.</p>
+                <button class="expand-btn" onclick="openModal('hobbes')">+ Ampliar información</button>
+            </div>
+
+            <div class="philosopher-card">
+                <div class="philosopher-header">
+                    <div class="philosopher-avatar">🔬</div>
+                    <div class="philosopher-meta">
+                        <h3>Pierre Gassendi</h3>
+                        <span>1592 – 1655 · Francia</span>
+                    </div>
+                </div>
+                <p>Rehabilitador del atomismo epicúreo. Frente al mecanicismo cartesiano (materia como extensión pura), Gassendi defiende la existencia de átomos reales con propiedades cualitativas. Su materialismo es más moderado que el de Hobbes: acepta la existencia de un alma racional inmaterial, pero naturaliza todos los procesos sensibles y psíquicos.</p>
+                <button class="expand-btn" onclick="openModal('gassendi')">+ Ampliar información</button>
+            </div>
+
+            <div class="philosopher-card">
+                <div class="philosopher-header">
+                    <div class="philosopher-avatar">🩺</div>
+                    <div class="philosopher-meta">
+                        <h3>Julien Offray de La Mettrie</h3>
+                        <span>1709 – 1751 · Francia</span>
+                    </div>
+                </div>
+                <p>Médico y filósofo. Su obra <em>L'Homme Machine</em> (1747) extiende el mecanicismo cartesiano a los seres humanos: si los animales son máquinas, los hombres también lo son. El alma no es más que la organización del cuerpo. Primer materialista declaradamente ateo y hedonista de la Ilustración.</p>
+                <button class="expand-btn" onclick="openModal('lamettrie')">+ Ampliar información</button>
+            </div>
+
+            <div class="philosopher-card">
+                <div class="philosopher-header">
+                    <div class="philosopher-avatar">📚</div>
+                    <div class="philosopher-meta">
+                        <h3>Claude Adrien Helvétius</h3>
+                        <span>1715 – 1771 · Francia</span>
+                    </div>
+                </div>
+                <p>Filósofo y filántropo. Su materialismo es sobre todo una <strong>teoría social</strong>: toda diferencia entre los hombres es producto de la educación, no de la naturaleza. El placer y el dolor son los únicos motores de la conducta; una buena legislación puede redirigir el interés privado hacia el bien público.</p>
+                <button class="expand-btn" onclick="openModal('helvetius')">+ Ampliar información</button>
+            </div>
+
+            <div class="philosopher-card">
+                <div class="philosopher-header">
+                    <div class="philosopher-avatar">⚛️</div>
+                    <div class="philosopher-meta">
+                        <h3>Paul-Henri Thiry, Barón d'Holbach</h3>
+                        <span>1723 – 1789 · Francia/Alemania</span>
+                    </div>
+                </div>
+                <p>Autor del <em>Système de la Nature</em> (1770), la «Biblia del materialismo» ilustrado. Para Holbach la naturaleza es el único ser que existe: un todo material regido por leyes necesarias. La religión es ignorancia y tiranía; la moral debe fundarse en el interés bien entendido. El materialismo alcanza aquí su expresión más radical y sistemática.</p>
+                <button class="expand-btn" onclick="openModal('holbach')">+ Ampliar información</button>
+            </div>
+
+            <div class="philosopher-card">
+                <div class="philosopher-header">
+                    <div class="philosopher-avatar">🌿</div>
+                    <div class="philosopher-meta">
+                        <h3>Denis Diderot</h3>
+                        <span>1713 – 1784 · Francia</span>
+                    </div>
+                </div>
+                <p>Director de la <em>Encyclopédie</em> y pensador extraordinariamente original. Diderot desarrolla un <strong>materialismo dinámico y transformista</strong>: la materia posee sensibilidad latente y la vida emerge de su organización. Anticipa la teoría de la evolución y el concepto moderno de organismo. Sus mejores ideas se expresan en diálogos literarios y escritos póstumos.</p>
+                <button class="expand-btn" onclick="openModal('diderot')">+ Ampliar información</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ═══════ LÍNEA TEMPORAL ═══════ -->
+    <div class="section" id="linea-temporal">
+        <div class="section-header">
+            <div class="section-icon">📅</div>
+            <h2 class="section-title">Línea temporal</h2>
+        </div>
+
+        <div class="prose">
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">1651</div>
+                    <p class="timeline-event">Hobbes publica el <em>Leviatán</em>. Primer gran sistema materialista moderno: naturaleza, alma, mente y Estado explicados mediante cuerpos en movimiento.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">1655</div>
+                    <p class="timeline-event">Gassendi publica <em>Syntagma Philosophicum</em> (póstumo, 1658). Rehabilitación sistemática del atomismo epicúreo conciliado con el cristianismo.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">1677</div>
+                    <p class="timeline-event">Publicación póstuma de la <em>Ética</em> de Spinoza. Su <strong>monismo de la sustancia</strong> —Dios o Naturaleza, con extensión y pensamiento como atributos— ejerce una profunda influencia sobre el materialismo ilustrado, aunque Spinoza no era propiamente materialista.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">1690</div>
+                    <p class="timeline-event">Locke publica el <em>Ensayo sobre el entendimiento humano</em>. Aunque empirista, no materialista, abre la puerta: sus sugerencias de que Dios podría haber dotado a la materia de capacidad de pensar alimentaron el debate posterior.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">1747</div>
+                    <p class="timeline-event">La Mettrie publica <em>L'Homme Machine</em>. Escándalo en toda Europa: el ser humano es una máquina orgánica, el alma es el cuerpo en funcionamiento. La Mettrie huye a Prusia bajo la protección de Federico II.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">1751</div>
+                    <p class="timeline-event">Comienza la publicación de la <em>Encyclopédie</em> de Diderot y d'Alembert. El proyecto difunde las ideas ilustradas y materialistas a lo largo de Europa.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">1758</div>
+                    <p class="timeline-event">Helvétius publica <em>De l'Esprit</em>. Condenado por el Parlamento de París y la Sorbona. Defiende que el entendimiento es pura sensación y que el interés personal es el motor universal de la conducta humana.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">1770</div>
+                    <p class="timeline-event">D'Holbach publica anónimamente el <em>Système de la Nature</em>. Es el manifiesto del ateísmo y el materialismo más sistemático del siglo XVIII. Voltaire y Rousseau lo rechazan a pesar de compartir muchas premisas ilustradas.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">1789</div>
+                    <p class="timeline-event">Revolución Francesa. Las ideas materialistas e ilustradas tienen un papel en la deslegitimación del Antiguo Régimen, aunque su influencia directa sobre los revolucionarios es debatida.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════ CONCEPTOS CLAVE ═══════ -->
+    <div class="section" id="conceptos">
+        <div class="section-header">
+            <div class="section-icon">🔑</div>
+            <h2 class="section-title">Conceptos clave</h2>
+        </div>
+
+        <div class="concepts-grid">
+            <div class="concept-card">
+                <h4>⚙️ Mecanicismo</h4>
+                <p>La naturaleza funciona como una gran máquina: todo fenómeno es explicable mediante el movimiento y choque de partículas materiales. No hay finalidad, ni fuerzas ocultas, ni espíritus. Es el paradigma científico del siglo XVII adoptado filosóficamente por los materialistas.</p>
+            </div>
+
+            <div class="concept-card">
+                <h4>🧠 Sensacionismo</h4>
+                <p>Toda idea procede de la sensación. No hay ideas innatas (contra Descartes). El conocimiento humano es enteramente el producto de la experiencia sensorial, que a su vez es un proceso físico: movimiento nervioso que llega al cerebro.</p>
+            </div>
+
+            <div class="concept-card">
+                <h4>⛓️ Determinismo</h4>
+                <p>Todo acontecimiento, incluidos los pensamientos y las decisiones humanas, está causalmente determinado por leyes naturales. No existe libre albedrío. La voluntad libre es una ilusión producida por la ignorancia de las causas que nos determinan.</p>
+            </div>
+
+            <div class="concept-card">
+                <h4>🎭 Ateísmo y crítica religiosa</h4>
+                <p>El materialismo conduce lógicamente al ateísmo: si todo es materia regida por leyes necesarias, no hay lugar para un Dios creador que intervenga en el mundo. La religión es interpretada como ignorancia de la naturaleza y como instrumento de dominación política.</p>
+            </div>
+
+            <div class="concept-card">
+                <h4>😊 Hedonismo moral</h4>
+                <p>El placer y el dolor son los únicos resortes de la conducta humana. Una ética materialista consecuente reconoce esto y propone construir instituciones que canalicen el interés privado hacia el bien común, en vez de predicar virtudes contrarias a la naturaleza humana.</p>
+            </div>
+
+            <div class="concept-card">
+                <h4>🌱 Materialismo dinámico (Diderot)</h4>
+                <p>Frente al mecanicismo estático de Hobbes o La Mettrie, Diderot propone una materia activa, dotada de sensibilidad potencial, capaz de autoorganizarse en formas cada vez más complejas. Anticipa el transformismo y el concepto moderno de emergencia.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════ OBRAS FUNDAMENTALES ═══════ -->
+    <div class="section" id="obras">
+        <div class="section-header">
+            <div class="section-icon">📚</div>
+            <h2 class="section-title">Obras fundamentales</h2>
+        </div>
+
+        <div class="works-list">
+            <div class="work-item">
+                <span class="work-year">1651</span>
+                <div class="work-info">
+                    <h4>Leviatán — Thomas Hobbes</h4>
+                    <p>La obra cumbre del materialismo político-filosófico. Define el estado de naturaleza (guerra de todos contra todos), la psicología mecanicista y el contrato social como fundamento del Estado absoluto.</p>
+                </div>
+            </div>
+            <div class="work-item">
+                <span class="work-year">1655–58</span>
+                <div class="work-info">
+                    <h4>De Corpore / Syntagma Philosophicum — Hobbes / Gassendi</h4>
+                    <p>Los sistemas filosóficos completos de ambos pensadores. Hobbes en <em>De Corpore</em> desarrolla la filosofía primera (ontología mecanicista); Gassendi en el <em>Syntagma</em> reconstruye el epicureísmo desde la filosofía natural moderna.</p>
+                </div>
+            </div>
+            <div class="work-item">
+                <span class="work-year">1747</span>
+                <div class="work-info">
+                    <h4>L'Homme Machine — La Mettrie</h4>
+                    <p>«El hombre-máquina». La tesis más provocadora del siglo: el ser humano es únicamente un mecanismo orgánico complejo. El alma es la vida del cuerpo; sin cuerpo, no hay alma. Inauguró el debate sobre la reducción de lo mental a lo físico.</p>
+                </div>
+            </div>
+            <div class="work-item">
+                <span class="work-year">1751–72</span>
+                <div class="work-info">
+                    <h4>Encyclopédie — Diderot y d'Alembert</h4>
+                    <p>28 volúmenes de saber ilustrado. Aunque no es un texto filosófico en sentido estricto, difunde el sensacionismo, el materialismo y la crítica religiosa de forma sistemática a toda la intelectualidad europea.</p>
+                </div>
+            </div>
+            <div class="work-item">
+                <span class="work-year">1758</span>
+                <div class="work-info">
+                    <h4>De l'Esprit — Helvétius</h4>
+                    <p>El espíritu reducido a sensación, y la conducta a interés. Propuesta radical de reforma moral y política basada en una educación que alinee el interés individual con el bien general. Condenado y quemado públicamente en París.</p>
+                </div>
+            </div>
+            <div class="work-item">
+                <span class="work-year">1770</span>
+                <div class="work-info">
+                    <h4>Système de la Nature — D'Holbach</h4>
+                    <p>«La Biblia del materialismo». Exposición sistemática del universo como materia en movimiento eterno, sin Dios ni alma. Refutación de todos los argumentos en favor del espiritualismo y la religión. Publicado bajo pseudónimo por el riesgo que suponía.</p>
+                </div>
+            </div>
+            <div class="work-item">
+                <span class="work-year">1769</span>
+                <div class="work-info">
+                    <h4>Le Rêve de d'Alembert — Denis Diderot</h4>
+                    <p>Diálogo filosófico en tres partes donde Diderot expone su materialismo dinámico: sensibilidad latente de la materia, continuidad entre lo inorgánico y lo orgánico, transformismo biológico. Publicado solo póstumamente.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════ CONTEXTO HISTÓRICO ═══════ -->
+    <div class="section" id="contexto">
+        <div class="section-header">
+            <div class="section-icon">🏛️</div>
+            <h2 class="section-title">Contexto histórico y filosófico</h2>
+        </div>
+
+        <div class="context-box" style="margin-bottom: 16px;">
+            <h4>La Revolución Científica (siglo XVII)</h4>
+            <p>El materialismo moderno es hijo de la Revolución Científica. Copérnico, Galileo, Descartes y Newton establecieron que la naturaleza es un sistema de masas en movimiento regido por leyes matemáticas. Si esto es cierto para los planetas, ¿por qué no para los organismos y para la mente humana? Esa es la pregunta que lanza el materialismo filosófico.</p>
+            <p>La física de <strong>Newton</strong> en particular ofrece el modelo: el universo como un mecanismo de relojería perfecto. Los materialistas radicalizan este programa al eliminar la necesidad de un relojero.</p>
+        </div>
+
+        <div class="context-box" style="margin-bottom: 16px;">
+            <h4>Las guerras de religión y el libertinismo</h4>
+            <p>El siglo XVII vivió los efectos devastadores de las guerras de religión. En ese contexto nació el <strong>libertinismo erudito</strong>: un movimiento de pensadores que, bajo el manto del escepticismo, cuestionaban los dogmas religiosos. Gassendi, La Mothe le Vayer, Naudé y otros libertinos eruditos prepararon el camino para el materialismo ilustrado cultivando la duda, la filología crítica y el naturalismo.</p>
+            <p>La tradición clandestina de los <em>manuscrits philosophiques clandestins</em> —textos ateos y materialistas que circulaban de mano en mano— fue una vía paralela de difusión de ideas que las censuras oficiales no podían controlar del todo.</p>
+        </div>
+
+        <div class="context-box" style="margin-bottom: 16px;">
+            <h4>La Ilustración francesa (siglo XVIII)</h4>
+            <p>La Ilustración no es un movimiento homogéneo, pero comparte la confianza en la razón y la crítica de la superstición. El materialismo fue la corriente <strong>más radical</strong> dentro de ella: Voltaire y Rousseau, aunque ilustrados, rechazaron el ateísmo materialista. El <em>salon</em> de Holbach en París fue el centro neurálgico del materialismo ilustrado, frecuentado por Diderot, d'Alembert, Helvétius, Hume y Adam Smith.</p>
+        </div>
+
+        <div class="context-box">
+            <h4>Las implicaciones políticas y sociales</h4>
+            <p>El materialismo no era una posición políticamente inocente. Implica que la religión es una ilusión, que el clero es un instrumento de opresión y que los fundamentos del Antiguo Régimen son meramente convencionales y modificables. Por eso las obras materialistas se publicaban anónimamente, bajo pseudónimos, o fuera de Francia. Los autores que no eran lo bastante prudentes —como La Mettrie o Helvétius— debían huir o se arriesgaban a la condena, la cárcel o la muerte.</p>
+        </div>
+    </div>
+
+    <!-- ═══════ GRANDES DEBATES ═══════ -->
+    <div class="section" id="debates">
+        <div class="section-header">
+            <div class="section-icon">⚔️</div>
+            <h2 class="section-title">Grandes debates filosóficos</h2>
+        </div>
+
+        <div class="concepts-grid">
+            <div class="concept-card">
+                <h4>¿Puede la materia pensar?</h4>
+                <p>La pregunta central. Locke dejó abierta la posibilidad de que Dios hubiera dotado a la materia de pensamiento. Los materialistas respondieron: la materia, <em>bien organizada</em>, piensa por sí misma. El alma no es una sustancia distinta, sino la función de un órgano.</p>
+                <button class="expand-btn" onclick="openModal('debate-materia-pensar')" style="margin-top: 10px;">+ Ampliar</button>
+            </div>
+
+            <div class="concept-card">
+                <h4>¿Existe el libre albedrío?</h4>
+                <p>Si todo está determinado por leyes naturales, la libertad es una ilusión. Pero entonces, ¿cómo fundar la moral y la responsabilidad? Los materialistas respondieron de diversas maneras: Holbach negó el libre albedrío sin paliativos; Diderot buscó una compatibilidad más sutil.</p>
+                <button class="expand-btn" onclick="openModal('debate-libre-albedrio')" style="margin-top: 10px;">+ Ampliar</button>
+            </div>
+
+            <div class="concept-card">
+                <h4>¿Es el hombre una máquina?</h4>
+                <p>La Mettrie tomó la fisiología de Descartes y la extendió al hombre: si los animales son autómatas, los humanos también lo son. Sus críticos señalaron que esto elimina toda diferencia moralmente relevante entre humanos y bestias.</p>
+                <button class="expand-btn" onclick="openModal('debate-hombre-maquina')" style="margin-top: 10px;">+ Ampliar</button>
+            </div>
+
+            <div class="concept-card">
+                <h4>¿Cómo surgió la vida de la materia?</h4>
+                <p>Si todo es materia inerte, ¿de dónde viene la vida? Diderot propuso que la materia posee <em>sensibilidad latente</em> que se actualiza en ciertas formas de organización. Este proto-emergentismo fue la respuesta materialista más sofisticada al problema de la vida.</p>
+                <button class="expand-btn" onclick="openModal('debate-vida')" style="margin-top: 10px;">+ Ampliar</button>
+            </div>
+
+            <div class="concept-card">
+                <h4>Materialismo vs. deísmo ilustrado</h4>
+                <p>Voltaire y Rousseau aceptaban la Ilustración pero rechazaban el ateísmo materialista. Para Voltaire, el orden del universo prueba la existencia de un Dios ordenador (argumento del relojero). Este debate interno de la Ilustración fue uno de los más ricos del siglo XVIII.</p>
+                <button class="expand-btn" onclick="openModal('debate-deismo')" style="margin-top: 10px;">+ Ampliar</button>
+            </div>
+
+            <div class="concept-card">
+                <h4>¿Puede haber moral sin Dios?</h4>
+                <p>La objeción más frecuente al materialismo ateo: sin Dios ni alma inmortal, ¿qué frena el egoísmo? Los materialistas respondieron: el interés bien entendido, el placer a largo plazo, la sociabilidad natural. Helvétius y Holbach desarrollaron éticas seculares completas.</p>
+                <button class="expand-btn" onclick="openModal('debate-moral')" style="margin-top: 10px;">+ Ampliar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════ GLOSARIO ═══════ -->
+    <div class="section" id="glosario">
+        <div class="section-header">
+            <div class="section-icon">📋</div>
+            <h2 class="section-title">Glosario de términos</h2>
+        </div>
+
+        <div class="glossary">
+            <dl class="glossary-term">
+                <dt>Materialismo</dt>
+                <dd>Doctrina filosófica según la cual la única sustancia que existe es la materia (y sus formas de movimiento, energía u organización). Todo fenómeno, incluidos los mentales, es en última instancia material.</dd>
+            </dl>
+            <dl class="glossary-term">
+                <dt>Mecanicismo</dt>
+                <dd>Concepción de la naturaleza como una gran máquina: todos los procesos son explicables mediante el movimiento y choque de partículas materiales, sin necesidad de fuerzas vitales, almas o finalidades.</dd>
+            </dl>
+            <dl class="glossary-term">
+                <dt>Atomismo</dt>
+                <dd>Teoría, remontable a Demócrito y Epicuro, según la cual la materia está compuesta por partículas indivisibles (átomos) que se mueven en el vacío. Gassendi la rehabilitó en el siglo XVII, conciliándola con el teísmo.</dd>
+            </dl>
+            <dl class="glossary-term">
+                <dt>Determinismo</dt>
+                <dd>Tesis según la cual todo acontecimiento, incluidos los actos humanos, está causalmente determinado por el estado anterior del universo y las leyes naturales. Implica la negación del libre albedrío en sentido estricto.</dd>
+            </dl>
+            <dl class="glossary-term">
+                <dt>Sensacionismo</dt>
+                <dd>Posición epistemológica que hace derivar todo conocimiento de la sensación. Ligado al empirismo de Locke y Condillac, pero radicalizado por los materialistas, que identifican la sensación con procesos físico-cerebrales.</dd>
+            </dl>
+            <dl class="glossary-term">
+                <dt>Monismo</dt>
+                <dd>Posición metafísica que afirma que la realidad está compuesta por una sola sustancia o principio. El materialismo es un monismo materialista; Spinoza propuso un monismo neutro (la sustancia tiene extensión y pensamiento como atributos).</dd>
+            </dl>
+            <dl class="glossary-term">
+                <dt>Dualismo cartesiano</dt>
+                <dd>La doctrina de Descartes según la cual existen dos sustancias irreducibles: <em>res cogitans</em> (sustancia pensante, el alma) y <em>res extensa</em> (sustancia extensa, el cuerpo). Los materialistas lo rechazaron por considerar que duplicaba innecesariamente las entidades.</dd>
+            </dl>
+            <dl class="glossary-term">
+                <dt>Deísmo</dt>
+                <dd>Posición religiosa ilustrada que afirma la existencia de un Dios creador que, tras poner en marcha el universo, no interviene en él. Se diferencia del teísmo (que admite la providencia y la revelación) y del ateísmo materialista.</dd>
+            </dl>
+            <dl class="glossary-term">
+                <dt>Sensibilidad latente</dt>
+                <dd>Concepto de Diderot. La materia posee en potencia la capacidad de sentir, que se actualiza en determinadas formas de organización. Es el puente entre materia inorgánica y vida consciente dentro del materialismo dinámico.</dd>
+            </dl>
+            <dl class="glossary-term">
+                <dt>Estado de naturaleza</dt>
+                <dd>En Hobbes, la condición hipotética de los seres humanos antes de cualquier organización política: «guerra de todos contra todos» (<em>bellum omnium contra omnes</em>). Justifica la necesidad del contrato social y el soberano absoluto.</dd>
+            </dl>
+        </div>
+    </div>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>Materiales elaborados por Francisco Jiménez · Dpto. de Filosofía · <a href="https://pacofilo.github.io/filoalquipir/" target="_blank">IES Alquipir, Cehegín</a></p>
+</footer>
+
+
+<!-- ══════════════════════════════════════
+     MODALES / GLOBOS
+══════════════════════════════════════ -->
+
+<!-- Modal: Hobbes -->
+<div class="modal-overlay" id="modal-hobbes">
+    <div class="modal-box">
+        <div class="modal-header">
+            <div>
+                <div class="modal-title">Thomas Hobbes (1588–1679)</div>
+                <div class="modal-subtitle">Padre del materialismo político moderno · Inglaterra</div>
+            </div>
+            <button class="modal-close" onclick="closeModal('hobbes')">✕</button>
+        </div>
+        <div class="modal-body">
+            <span class="modal-tag">Materialismo mecanicista</span>
+            <h4>Vida y contexto</h4>
+            <p>Nacido en Malmesbury (Wiltshire), Hobbes vivió las convulsiones de la Revolución inglesa: la guerra civil, la ejecución de Carlos I y el gobierno de Cromwell. Esa experiencia marcó profundamente su filosofía política. Pasó largas estancias en el continente, donde conoció a Galileo y a Descartes, cuya filosofía mecánica lo influenció decisivamente.</p>
+            <h4>El materialismo de Hobbes</h4>
+            <p>Para Hobbes, <strong>todo lo que existe es cuerpo</strong> (materia) y todo lo que ocurre es movimiento. Esta tesis, aparentemente simple, tiene consecuencias radicales:</p>
+            <ul>
+                <li>El <strong>alma humana</strong> no es una sustancia inmaterial, sino un conjunto de procesos corporales: sensación como movimiento que va del exterior al cerebro, imaginación como movimiento residual, pensamiento como secuencia de imágenes.</li>
+                <li><strong>Dios</strong>, si existe, debe ser también un cuerpo sutil (Hobbes es equívoco aquí para evitar la acusación de ateísmo).</li>
+                <li>Los <strong>espíritus</strong> de la Biblia deben entenderse metafóricamente; la teología natural no puede decirnos nada positivo sobre la naturaleza divina.</li>
+            </ul>
+            <h4>Filosofía política</h4>
+            <p>El materialismo de Hobbes sustenta su teoría del Estado. Los seres humanos son máquinas movidas por el deseo (apetito) y la aversión (huida). En el estado de naturaleza —sin gobierno— la vida es «solitaria, pobre, sucia, brutal y breve». El <strong>contrato social</strong> crea el soberano (el Leviatán), que monopoliza el poder para garantizar la paz. El soberano no puede ser resistido: la estabilidad política vale más que cualquier otro bien.</p>
+            <div class="modal-quote">«El conocimiento del hombre no es más que experiencia acumulada, y la razón no es sino cálculo.»</div>
+            <h4>Influencia posterior</h4>
+            <p>Hobbes influyó en Spinoza (que radicalizó algunas de sus ideas), en los libertinos franceses y en los materialistas del siglo XVIII. Su psicología mecanicista fue la base del asociacionismo de Hume y la tradición empirista. Su filosofía política sigue siendo referencia obligada en los debates sobre el Estado, la soberanía y el contrato social.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Gassendi -->
+<div class="modal-overlay" id="modal-gassendi">
+    <div class="modal-box">
+        <div class="modal-header">
+            <div>
+                <div class="modal-title">Pierre Gassendi (1592–1655)</div>
+                <div class="modal-subtitle">Rehabilitador del atomismo epicúreo · Francia</div>
+            </div>
+            <button class="modal-close" onclick="closeModal('gassendi')">✕</button>
+        </div>
+        <div class="modal-body">
+            <span class="modal-tag">Atomismo moderado</span>
+            <h4>Vida y obra</h4>
+            <p>Sacerdote y canónigo, Gassendi fue también matemático, astrónomo y filósofo. Polemizó con Descartes (sus <em>Objeciones</em> a las <em>Meditaciones</em> son extraordinariamente agudas) y se propuso rehabilitar la filosofía de Epicuro, expurgándola de sus elementos que contradecían el dogma cristiano.</p>
+            <h4>El atomismo de Gassendi</h4>
+            <p>Frente al mecanicismo cartesiano —que reduce la materia a extensión geométrica pura, sin cualidades—, Gassendi defiende la existencia de <strong>átomos reales</strong> con propiedades cualitativas (tamaño, figura, peso). Los átomos se mueven en el vacío y sus combinaciones producen todos los cuerpos compuestos.</p>
+            <p>Este atomismo es más <em>físico</em> que el de Descartes y más cercano a la intuición científica moderna (el atomismo de Newton debe mucho a Gassendi). Sin embargo, Gassendi acepta la existencia de un <strong>alma racional inmaterial</strong> creada directamente por Dios, distinguiéndola del alma sensitiva y vegetativa (que sí son materiales).</p>
+            <h4>Moral epicúrea</h4>
+            <p>Gassendi rehabilitó también la ética de Epicuro, que identificaba el bien con el placer (<em>hedone</em>) y proponía la tranquilidad del alma (<em>ataraxia</em>) como meta de la vida virtuosa. Esta rehabilitación tuvo un enorme impacto en la moral ilustrada posterior.</p>
+            <p>Su influencia llegó a través de sus discípulos (Bernier, Chapelle) y de su presencia en el horizonte filosófico de los libertinos eruditos y los primeros ilustrados.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: La Mettrie -->
+<div class="modal-overlay" id="modal-lamettrie">
+    <div class="modal-box">
+        <div class="modal-header">
+            <div>
+                <div class="modal-title">Julien Offray de La Mettrie (1709–1751)</div>
+                <div class="modal-subtitle">El filósofo-médico escandaloso · Francia</div>
+            </div>
+            <button class="modal-close" onclick="closeModal('lamettrie')">✕</button>
+        </div>
+        <div class="modal-body">
+            <span class="modal-tag">Materialismo radical</span>
+            <h4>Vida y contexto</h4>
+            <p>Médico formado en Leiden, La Mettrie fue un personaje extraordinariamente combativo. Sus obras le valieron la expulsión del ejército francés, el exilio a los Países Bajos y finalmente la protección de Federico II de Prusia, donde murió en 1751 —según la leyenda, de una indigestión de paté—. Sus libros fueron quemados públicamente en Francia y en los Países Bajos.</p>
+            <h4>El hombre-máquina</h4>
+            <p>La tesis de <em>L'Homme Machine</em> parte de la fisiología de Descartes: éste había sostenido que los animales eran autómatas puros (máquinas sin alma). La Mettrie da el paso que Descartes no dio: <strong>los seres humanos también son máquinas</strong>, sólo que más complejas.</p>
+            <p>Sus argumentos proceden de la medicina y la fisiología:</p>
+            <ul>
+                <li>Los estados mentales dependen del estado corporal: el opio, el vino o la fiebre cambian el pensamiento, ergo el pensamiento es función del cuerpo.</li>
+                <li>Los animales muestran conductas inteligentes sin necesidad de un alma racional.</li>
+                <li>Las lesiones cerebrales alteran la personalidad y la razón: el alma no es independiente del cerebro.</li>
+            </ul>
+            <div class="modal-quote">«El cerebro tiene sus músculos para pensar como las piernas los tienen para caminar.»</div>
+            <h4>Ética hedonista</h4>
+            <p>La Mettrie concluye que, si somos máquinas, la moral debe basarse en la naturaleza real del hombre, no en fantasías sobrenaturales. La búsqueda del placer y la evitación del dolor son los únicos guías válidos. Esta posición escandalizó incluso a sus compañeros ilustrados, pero fue influyente en el hedonismo posterior.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Helvétius -->
+<div class="modal-overlay" id="modal-helvetius">
+    <div class="modal-box">
+        <div class="modal-header">
+            <div>
+                <div class="modal-title">Claude Adrien Helvétius (1715–1771)</div>
+                <div class="modal-subtitle">El materialismo como teoría social · Francia</div>
+            </div>
+            <button class="modal-close" onclick="closeModal('helvetius')">✕</button>
+        </div>
+        <div class="modal-body">
+            <span class="modal-tag">Materialismo social</span>
+            <h4>Vida y contexto</h4>
+            <p>Helvétius fue un hombre de fortuna (fue durante años fermier général, recaudador de impuestos reales) que puso su riqueza al servicio de la filosofía y la filantropía. Su libro <em>De l'Esprit</em> (1758) fue condenado por el Parlamento y la Sorbona y quemado públicamente, lo que obligó a Helvétius a hacer varias retractaciones públicas que nadie tomó en serio.</p>
+            <h4>Sensacionismo radical</h4>
+            <p>Helvétius lleva el sensacionismo de Locke y Condillac a sus consecuencias más extremas: <strong>toda operación intelectual se reduce a sensación</strong>. No existe ninguna facultad mental irreducible al placer y al dolor. La inteligencia, el genio, el juicio moral: todo es en última instancia sensación organizada.</p>
+            <h4>Igualdad natural e importancia de la educación</h4>
+            <p>Si todo procede de la sensación y la experiencia, todas las diferencias de talento e inteligencia entre los hombres son producto de la <strong>educación y el ambiente</strong>, no de diferencias innatas. Esta tesis (que el propio Helvétius llevó demasiado lejos) tuvo consecuencias políticas enormes: si la desigualdad es artificial, puede ser corregida.</p>
+            <div class="modal-quote">«La educación puede hacerlo todo. El hombre es lo que la educación hace de él.»</div>
+            <h4>Interés como motor universal</h4>
+            <p>El <strong>interés personal</strong> (búsqueda del placer, huida del dolor) es el motor universal de la conducta humana. No se trata de deplorar esto, sino de utilizarlo: una buena legislación debe diseñar instituciones en las que el interés privado coincida con el bien público. Esta idea influyó profundamente en el utilitarismo de Bentham.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Holbach -->
+<div class="modal-overlay" id="modal-holbach">
+    <div class="modal-box">
+        <div class="modal-header">
+            <div>
+                <div class="modal-title">Baron d'Holbach (1723–1789)</div>
+                <div class="modal-subtitle">La «Biblia del materialismo» · Francia / Palatinado</div>
+            </div>
+            <button class="modal-close" onclick="closeModal('holbach')">✕</button>
+        </div>
+        <div class="modal-body">
+            <span class="modal-tag">Ateísmo sistemático</span>
+            <h4>El salón de Holbach</h4>
+            <p>Paul-Henri Thiry, barón d'Holbach, fue el anfitrión del <em>salon</em> más influyente de la Ilustración parisina. En su casa de la rue Royale se reunían Diderot, d'Alembert, Helvétius, Hume, Adam Smith, Benjamin Franklin y muchos otros. Su fortuna le permitía publicar obras prohibidas, generalmente de forma anónima, desde los Países Bajos.</p>
+            <h4>El «Système de la Nature»</h4>
+            <p>Publicado bajo el seudónimo de «Mirabaud» en 1770, el <em>Système de la Nature</em> es la exposición más sistemática y radical del materialismo ateo del siglo XVIII. Sus tesis principales:</p>
+            <ul>
+                <li>La <strong>naturaleza es la única realidad</strong>: un todo material en movimiento eterno, sin comienzo ni fin, sin creador.</li>
+                <li>El <strong>alma no existe</strong> como sustancia separada: es únicamente el conjunto de funciones del cerebro.</li>
+                <li>El <strong>libre albedrío es una ilusión</strong>: todo está determinado por causas físicas. El hombre no es más libre que las piedras o los planetas.</li>
+                <li>La <strong>religión es ignorancia</strong> de las causas naturales y herramienta de opresión política de los sacerdotes y los tiranos.</li>
+            </ul>
+            <div class="modal-quote">«El hombre es desgraciado porque desconoce la naturaleza. El remedio de sus males está en la naturaleza misma.»</div>
+            <h4>Recepción y críticas</h4>
+            <p>El libro fue atacado desde todos los ángulos. Voltaire, aunque deísta, lo rechazó como peligroso e injustificado. Rousseau se sintió profundamente incómodo con su determinismo y su ateísmo. Federico II de Prusia, que conocía bien el materialismo, escribió una refutación. Kant lo leyó y el problema que plantea —cómo fundar la moral en un universo determinista— está en el centro de su filosofía práctica.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Diderot -->
+<div class="modal-overlay" id="modal-diderot">
+    <div class="modal-box">
+        <div class="modal-header">
+            <div>
+                <div class="modal-title">Denis Diderot (1713–1784)</div>
+                <div class="modal-subtitle">Materialismo dinámico y transformismo · Francia</div>
+            </div>
+            <button class="modal-close" onclick="closeModal('diderot')">✕</button>
+        </div>
+        <div class="modal-body">
+            <span class="modal-tag">Materialismo dinámico</span>
+            <h4>El más original de los materialistas</h4>
+            <p>Diderot es, de todos los materialistas ilustrados, el más creativo y el más difícil de encasillar. Director de la <em>Encyclopédie</em> durante veinte años, pasó por el deísmo, el escepticismo y el materialismo, elaborando un pensamiento en continua evolución que expresó preferentemente en diálogos, cartas y escritos que no publicó en vida.</p>
+            <h4>Sensibilidad latente</h4>
+            <p>El problema central del materialismo es explicar cómo surge la <strong>vida y la conciencia</strong> a partir de la materia inerte. Diderot propone una solución original: la materia no es inerte en sentido absoluto, sino que posee una <strong>sensibilidad potencial o latente</strong> que se actualiza en determinadas formas de organización.</p>
+            <p>Su argumento: si un ser dotado de sensación puede surgir de la materia (como ocurre con el huevo que se desarrolla en pollo), entonces la sensibilidad no es algo radicalmente ajeno a la materia, sino una propiedad que emerge en ciertas condiciones de organización.</p>
+            <h4>Transformismo biológico</h4>
+            <p>Diderot anticipa la idea de evolución: las especies no son fijas sino que se transforman a lo largo del tiempo. En <em>Le Rêve de d'Alembert</em> especula con la posibilidad de que todas las formas de vida procedan de variaciones de una materia sensible primitiva. Esta intuición extraordinaria anticipó en ochenta años la teoría de Darwin.</p>
+            <div class="modal-quote">«Todo cambia, todo pasa; sólo el todo permanece. El mundo comienza y termina sin cesar.»</div>
+            <h4>El «Rêve de d'Alembert»</h4>
+            <p>Escrito en 1769 pero publicado sólo póstumamente, este diálogo filosófico en tres partes es su obra maestra filosófica. En ella, Diderot (el interlocutor) convierte al matemático d'Alembert a su materialismo dinámico. El diálogo es también una reflexión sobre los límites del sueño y la vigilia, la identidad personal y la continuidad entre lo orgánico y lo inorgánico.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Debate materia puede pensar -->
+<div class="modal-overlay" id="modal-debate-materia-pensar">
+    <div class="modal-box">
+        <div class="modal-header">
+            <div>
+                <div class="modal-title">¿Puede la materia pensar?</div>
+                <div class="modal-subtitle">El debate central del materialismo moderno</div>
+            </div>
+            <button class="modal-close" onclick="closeModal('debate-materia-pensar')">✕</button>
+        </div>
+        <div class="modal-body">
+            <span class="modal-tag">Debate filosófico</span>
+            <p>Este es el debate más fundamental del materialismo moderno y sigue siendo relevante hoy. La pregunta es: ¿puede un sistema puramente físico —neuronas, sinapsis, procesos electroquímicos— <em>pensar</em>, sentir, ser consciente?</p>
+            <h4>La posición cartesiana (dualismo)</h4>
+            <p>Descartes sostuvo que el pensamiento es absolutamente irreducible a la extensión (materia). Son dos sustancias distintas. La materia, por su propia naturaleza (extensión), no puede pensar. Pensar requiere una sustancia inmaterial: el alma o <em>res cogitans</em>.</p>
+            <h4>La apertura de Locke</h4>
+            <p>En el <em>Ensayo sobre el entendimiento humano</em> (1690), Locke sugirió, con cautela, que no podemos saber si Dios ha «superañadido» la capacidad de pensamiento a cierta materia bien organizada. Esta observación —aparentemente menor— fue explosiva: si Dios puede dotar a la materia de pensamiento, quizá la materia <em>organizada de cierta manera</em> piensa por sí misma.</p>
+            <h4>La respuesta materialista</h4>
+            <p>Los materialistas del siglo XVIII afirmaron que el pensamiento <em>es</em> simplemente la actividad de un cerebro bien organizado. Sus argumentos:</p>
+            <ul>
+                <li><strong>Argumento fisiológico:</strong> estados mentales dependen de estados cerebrales (enfermedad, drogas, lesiones alteran el pensamiento).</li>
+                <li><strong>Argumento de la parsimonia:</strong> no hay necesidad de postular una sustancia inmaterial adicional si los procesos cerebrales bastan para explicar el pensamiento.</li>
+                <li><strong>Argumento del problema de la interacción:</strong> si alma y cuerpo son sustancias heterogéneas, ¿cómo interactúan? El dualismo genera más problemas de los que resuelve.</li>
+            </ul>
+            <h4>El problema difícil de la conciencia</h4>
+            <p>El debate no se ha cerrado. El filósofo David Chalmers formuló en 1995 el «problema difícil de la conciencia»: aunque podamos explicar todos los procesos funcionales del cerebro, ¿por qué hay <em>algo que se siente</em> ser yo? ¿Por qué hay experiencia subjetiva? Esta pregunta, que Diderot ya intuía, sigue sin respuesta satisfactoria.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Debate libre albedrío -->
+<div class="modal-overlay" id="modal-debate-libre-albedrio">
+    <div class="modal-box">
+        <div class="modal-header">
+            <div>
+                <div class="modal-title">¿Existe el libre albedrío?</div>
+                <div class="modal-subtitle">Determinismo y responsabilidad moral</div>
+            </div>
+            <button class="modal-close" onclick="closeModal('debate-libre-albedrio')">✕</button>
+        </div>
+        <div class="modal-body">
+            <span class="modal-tag">Debate filosófico</span>
+            <p>Si todo ocurre según leyes físicas necesarias —si el universo es una máquina determinista—, ¿puede el ser humano actuar de otro modo que como actúa? ¿Hay responsabilidad moral sin libertad?</p>
+            <h4>La posición de Holbach: negación radical</h4>
+            <p>Holbach fue el más contundente: el libre albedrío es una ilusión. Los seres humanos se creen libres porque desconocen las causas que los determinan. Una bola de billar no «elige» su trayectoria: tampoco los humanos eligen sus decisiones. «La libertad no es más que el poder de hacer lo que se quiere; y lo que se quiere está siempre determinado por causas anteriores.»</p>
+            <h4>Consecuencias para la moral y el derecho</h4>
+            <p>Si no hay libre albedrío, ¿cómo justificar el castigo? Los materialistas respondieron: el castigo no es <em>retribución</em> (que presupone responsabilidad), sino <em>disuasión</em>. Se castiga no porque el criminal «mereciera» su pena, sino porque el miedo al castigo es una causa física que puede disuadir a otros.</p>
+            <h4>Compatibilismo (Diderot y otros)</h4>
+            <p>Diderot buscó una posición más matizada: quizá «libertad» y «determinismo» no son contradictorios. Ser libre puede significar actuar según la propia naturaleza sin coacción externa, aunque esa naturaleza esté determinada. Esta posición —el <strong>compatibilismo</strong>— es la más influyente en la filosofía analítica contemporánea.</p>
+            <div class="modal-quote">«El hombre creerá siempre que es libre mientras ignore las cadenas que lo atan.»<br><span style="font-size: 14px; color: var(--text-tertiary);">— D'Holbach, Système de la Nature</span></div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Debate hombre máquina -->
+<div class="modal-overlay" id="modal-debate-hombre-maquina">
+    <div class="modal-box">
+        <div class="modal-header">
+            <div>
+                <div class="modal-title">¿Es el hombre una máquina?</div>
+                <div class="modal-subtitle">Mecanicismo y dignidad humana</div>
+            </div>
+            <button class="modal-close" onclick="closeModal('debate-hombre-maquina')">✕</button>
+        </div>
+        <div class="modal-body">
+            <span class="modal-tag">Debate filosófico</span>
+            <h4>Descartes: los animales sí, los hombres no</h4>
+            <p>Descartes sostuvo que los animales son autómatas puros: máquinas sin alma, sin pensamiento, sin dolor real. Un perro que gime no «siente» dolor; es simplemente un mecanismo que produce ese sonido cuando se activa el resorte correspondiente. El ser humano es diferente: tiene un alma racional inmaterial que lo distingue de las bestias.</p>
+            <h4>La Mettrie: los humanos también</h4>
+            <p>La Mettrie da el paso siguiente: si los animales son máquinas, y los humanos somos animales (más complejos, pero anatómicamente similares), entonces los humanos también somos máquinas. La diferencia es de grado (complejidad de organización), no de naturaleza (presencia o ausencia de alma inmaterial).</p>
+            <h4>Objeciones al mecanicismo radical</h4>
+            <p>Los críticos señalaron varias dificultades:</p>
+            <ul>
+                <li>Las máquinas no tienen experiencia subjetiva. ¿Cómo surge la conciencia de un mecanismo?</li>
+                <li>Si los seres humanos son máquinas, ¿qué diferencia moral hay entre ellos y cualquier otro objeto?</li>
+                <li>El lenguaje y la creatividad humanas parecen superar lo que puede esperarse de un mero mecanismo.</li>
+            </ul>
+            <h4>Relevancia contemporánea</h4>
+            <p>El debate vive hoy en la inteligencia artificial: si una máquina puede comportarse de manera indistinguible de un ser humano (test de Turing), ¿tiene derechos morales? ¿Hay algo en la conciencia humana que escapa a la simulación mecánica? Las preguntas de La Mettrie siguen abiertas.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Debate vida -->
+<div class="modal-overlay" id="modal-debate-vida">
+    <div class="modal-box">
+        <div class="modal-header">
+            <div>
+                <div class="modal-title">¿Cómo surgió la vida de la materia?</div>
+                <div class="modal-subtitle">Vitalismo vs. materialismo</div>
+            </div>
+            <button class="modal-close" onclick="closeModal('debate-vida')">✕</button>
+        </div>
+        <div class="modal-body">
+            <span class="modal-tag">Debate filosófico</span>
+            <h4>El problema para el materialismo</h4>
+            <p>Si todo es materia inerte en movimiento, ¿cómo explicar la vida? Los organismos no son simples mecanismos: se autoorganizan, se reproducen, se adaptan al medio, tienen una «finalidad interna» que las piedras y los planetas no tienen. El materialismo mecanicista del siglo XVII parecía no poder dar cuenta de esto.</p>
+            <h4>El vitalismo como alternativa</h4>
+            <p>Los vitalistas sostuvieron que los seres vivos poseen un principio vital o fuerza orgánica irreducible a la física y la química. Este principio —llamado <em>entelequia</em>, <em>vis vitalis</em>, <em>alma vegetativa</em>— distingue lo vivo de lo inerte. El vitalismo fue una posición dominante en biología hasta finales del siglo XIX.</p>
+            <h4>La solución de Diderot: sensibilidad latente y emergencia</h4>
+            <p>Diderot propuso una solución intermedia: la materia no es completamente inerte. Posee una <strong>sensibilidad latente o potencial</strong> que se actualiza en determinadas formas de organización. La diferencia entre un mineral y un ser vivo no es que el segundo tenga un principio vital adicional, sino que su organización es de un tipo diferente que activa propiedades que la materia simple no exhibe.</p>
+            <p>Este proto-emergentismo anticipa ideas del siglo XX: las propiedades de un sistema complejo (la conciencia, la vida) no estaban «ocultas» en sus partes, sino que emergen de la organización de esas partes.</p>
+            <div class="modal-quote">«El secreto de la vida no está en la materia, sino en la forma de su organización.»</div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Debate deísmo -->
+<div class="modal-overlay" id="modal-debate-deismo">
+    <div class="modal-box">
+        <div class="modal-header">
+            <div>
+                <div class="modal-title">Materialismo vs. Deísmo ilustrado</div>
+                <div class="modal-subtitle">Un debate interno de la Ilustración</div>
+            </div>
+            <button class="modal-close" onclick="closeModal('debate-deismo')">✕</button>
+        </div>
+        <div class="modal-body">
+            <span class="modal-tag">Debate filosófico</span>
+            <h4>¿Qué es el deísmo?</h4>
+            <p>El deísmo es la posición que afirma la existencia de un Dios creador que, tras poner en marcha el universo, no interviene en él. No hay revelación, ni milagros, ni providencia. Dios es el «gran relojero» que fabricó el mecanismo y lo puso en marcha, pero no toca el reloj una vez en funcionamiento.</p>
+            <h4>Voltaire contra los materialistas</h4>
+            <p>Voltaire —el gran difusor de la Ilustración— era deísta y rechazó con dureza el ateísmo de Holbach. Sus argumentos:</p>
+            <ul>
+                <li><strong>Argumento del relojero:</strong> el orden del universo es evidencia de un diseñador inteligente. «Si hay un reloj, hay un relojero.»</li>
+                <li><strong>Argumento moral:</strong> sin Dios ni inmortalidad del alma, ¿por qué ser virtuoso? La religión es socialmente necesaria aunque sus dogmas sean discutibles.</li>
+                <li><strong>Argumento epistemológico:</strong> el ateísmo es tan dogmático como el teísmo. El agnóstico escéptico es más honesto intelectualmente.</li>
+            </ul>
+            <h4>La respuesta materialista</h4>
+            <p>Holbach respondió punto por punto. Al argumento del relojero: si el universo necesita un creador, ¿quién creó al creador? Al argumento moral: la experiencia muestra que la religión ha producido más crímenes que virtudes; una moral secular es posible y más sólida. Al argumento epistemológico: el ateísmo no es una fe, sino la simple constatación de la ausencia de evidencia de lo sobrenatural.</p>
+            <p>Este debate anticipó controversias que siguen vivas hoy entre científicos y filósofos de la religión.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Debate moral -->
+<div class="modal-overlay" id="modal-debate-moral">
+    <div class="modal-box">
+        <div class="modal-header">
+            <div>
+                <div class="modal-title">¿Puede haber moral sin Dios?</div>
+                <div class="modal-subtitle">Ética materialista y ética secular</div>
+            </div>
+            <button class="modal-close" onclick="closeModal('debate-moral')">✕</button>
+        </div>
+        <div class="modal-body">
+            <span class="modal-tag">Debate filosófico</span>
+            <h4>La objeción teológica</h4>
+            <p>La objeción más repetida al ateísmo materialista fue de orden moral: sin Dios, sin alma inmortal y sin premios y castigos en el más allá, ¿qué impide que cada cual actúe sólo en beneficio propio? ¿Por qué ser justo si la injusticia resulta más rentable?</p>
+            <h4>La respuesta de Helvétius: interés y legislación</h4>
+            <p>Helvétius reconoció que el motor de la conducta humana es el interés personal (búsqueda del placer, huida del dolor). Pero esto no conduce necesariamente al egoísmo destructor: una <strong>legislación inteligente</strong> puede diseñar instituciones en las que el interés privado coincida con el bien público. No se necesita religión: se necesita ingeniería social.</p>
+            <h4>La respuesta de Holbach: naturaleza y virtud</h4>
+            <p>Holbach argumentó que el ser humano es un ser social por naturaleza: su bienestar depende de la cooperación con los demás. El <strong>interés bien entendido</strong> —a largo plazo, teniendo en cuenta todas las consecuencias— conduce a la virtud. La moral religiosa que promete recompensas en el más allá es en realidad más «interesada» que la moral secular.</p>
+            <div class="modal-quote">«La virtud es simplemente el arte de hacerse feliz a través de la felicidad de los demás.»<br><span style="font-size: 14px; color: var(--text-tertiary);">— Helvétius</span></div>
+            <h4>Influencia en el utilitarismo</h4>
+            <p>Las ideas de Helvétius y Holbach influyeron directamente en <strong>Jeremy Bentham</strong>, fundador del utilitarismo. La fórmula benthamiana —«la mayor felicidad del mayor número» como criterio moral— es la versión anglicana de la ética materialista ilustrada. John Stuart Mill reconoció explícitamente esta deuda.</p>
+        </div>
+    </div>
+</div>
+
+
+<!-- ══════ SCRIPT ══════ -->
+<script>
+    function openModal(id) {
+        const overlay = document.getElementById('modal-' + id);
+        if (overlay) {
+            overlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+    }
+
+    function closeModal(id) {
+        const overlay = document.getElementById('modal-' + id);
+        if (overlay) {
+            overlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    }
+
+    // Cerrar al pinchar fuera del modal
+    document.querySelectorAll('.modal-overlay').forEach(overlay => {
+        overlay.addEventListener('click', function(e) {
+            if (e.target === overlay) {
+                overlay.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        });
+    });
+
+    // Cerrar con Escape
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            document.querySelectorAll('.modal-overlay.active').forEach(overlay => {
+                overlay.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+        }
+    });
+</script>
+
+</body>
+</html>
